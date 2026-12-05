@@ -4,7 +4,9 @@ Public journey transitioning into Senior Data Engineering, building SQL, Python,
 
 ## SQL
 
-21 patterns, Postgres, 63 problems (1 easy, 1 medium, 1 hard per pattern) in `sql/`.
+Two parts in `sql/`:
+- `interview-patterns/` — 21 patterns, Postgres, 63 problems (1 easy, 1 medium, 1 hard per pattern), from LeetCode and DataLemur.
+- `case-studies/` — business case studies with custom datasets, e.g. Ankit Bansal style problems.
 
 ## Python
 
