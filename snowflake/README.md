@@ -1,5 +1,7 @@
 # snowflake
 
-Snowflake — concepts, micro-partitions, Snowpipe vs COPY INTO, semi-structured VARIANT/FLATTEN, RBAC and masking. Hands-on when a fresh trial starts in 2027.
+Snowflake projects — as many as we can do with the free credits, on a new account we will create.
+
+Planned: multiple projects, free credits only. Hands-on when a fresh trial starts in 2027.
 
 Status: planned — skeleton only.
