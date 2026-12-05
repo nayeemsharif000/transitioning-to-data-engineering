@@ -1,7 +1,7 @@
 # api-ingestion-pagination-retry
 
-Python for Data Engineering pattern.
+API ingestion: cursor pagination, retry with exponential backoff + jitter, 429 / rate limits, idempotent watermark. Lowest-priority Python folder — defer first if time is short.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 10 problems (4 easy, 4 medium, 2 hard).
 
 Status: planned.

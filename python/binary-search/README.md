@@ -1,7 +1,7 @@
 # binary-search
 
-Python for Data Engineering pattern.
+Narrow, re-scoped to DE use: as-of joins with bisect (latest price at or before an event), nearest event within a tolerance. Not generic binary-search puzzles.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 6 problems (3 easy, 2 medium, 1 hard).
 
 Status: planned.

@@ -1,7 +1,7 @@
 # pandas-filter-groupby-merge
 
-Python for Data Engineering pattern.
+Tabular data with pandas: filter, groupby-aggregate, merge/join, pivot.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 10 problems (4 easy, 4 medium, 2 hard).
 
 Status: planned.

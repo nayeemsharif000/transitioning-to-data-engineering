@@ -1,9 +1,7 @@
 # 06-dedup-nulls-data-cleaning
 
-PySpark interview pattern.
+dropDuplicates vs distinct on composite keys, keep-latest by timestamp; fillna, coalesce, eqNullSafe.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 6 problems (3 easy, 2 medium, 1 hard).
 
 Status: planned.
-
-Note: proposed structure, to be verified.

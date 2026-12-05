@@ -1,9 +1,7 @@
 # 08-spark-sql
 
-PySpark interview pattern.
+Spark SQL: same problem in DataFrame API and spark.sql() with temp views; when SQL is clearer than the API.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 6 problems (3 easy, 2 medium, 1 hard).
 
 Status: planned.
-
-Note: proposed structure, to be verified.

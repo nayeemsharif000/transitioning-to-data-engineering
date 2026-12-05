@@ -1,7 +1,7 @@
 # sessionization-streaks-gaps-islands
 
-Python for Data Engineering pattern.
+Group point events into sessions (30-min inactivity gap) + consecutive streaks (gaps-and-islands).
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 10 problems (4 easy, 4 medium, 2 hard).
 
 Status: planned.

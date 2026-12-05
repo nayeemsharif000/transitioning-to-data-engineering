@@ -1,7 +1,7 @@
 # two-pointers
 
-Python for Data Engineering pattern.
+Two pointers over sorted data: pair sums, merging sorted iterators, removing duplicates in place.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 10 problems (4 easy, 4 medium, 2 hard).
 
 Status: planned.

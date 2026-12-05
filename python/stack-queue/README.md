@@ -1,7 +1,7 @@
 # stack-queue
 
-Python for Data Engineering pattern.
+Stacks and queues: valid parentheses, deque windows, HitCounter-style trailing windows.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 10 problems (4 easy, 4 medium, 2 hard).
 
 Status: planned.

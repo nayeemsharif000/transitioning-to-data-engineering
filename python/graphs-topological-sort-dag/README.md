@@ -1,7 +1,7 @@
 # graphs-topological-sort-dag
 
-Python for Data Engineering pattern.
+Narrow: DAG / topological sort only — pipeline task ordering, cycle detection, org-chart tree from edge list. No generic BFS/DFS or shortest path.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 6 problems (3 easy, 2 medium, 1 hard).
 
 Status: planned.

@@ -1,9 +1,7 @@
 # 02-select-filter-withcolumn
 
-PySpark interview pattern.
+select / filter / withColumn chains, when/otherwise bucketing, null-predicate behaviour, col/lit expressions.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 6 problems (3 easy, 2 medium, 1 hard).
 
 Status: planned.
-
-Note: proposed structure, to be verified.

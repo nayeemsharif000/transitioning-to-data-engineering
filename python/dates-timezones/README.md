@@ -1,7 +1,7 @@
 # dates-timezones
 
-Python for Data Engineering pattern.
+Dates and timezones: naive vs aware (never compare), normalise to UTC, DST-boundary timestamps, date arithmetic.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 10 problems (4 easy, 4 medium, 2 hard).
 
 Status: planned.

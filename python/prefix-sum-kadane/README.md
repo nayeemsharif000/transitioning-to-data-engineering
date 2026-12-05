@@ -1,7 +1,7 @@
 # prefix-sum-kadane
 
-Python for Data Engineering pattern.
+Narrow folder: subarray sum equals K, range-sum queries, maximum-sum contiguous subarray (Kadane).
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 6 problems (3 easy, 2 medium, 1 hard).
 
 Status: planned.

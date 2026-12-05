@@ -1,9 +1,7 @@
 # 07-strings-dates-arrays-explode
 
-PySpark interview pattern.
+Strings, dates, arrays: explode vs explode_outer, nested JSON flatten, sequence() calendar generation.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 6 problems (3 easy, 2 medium, 1 hard).
 
 Status: planned.
-
-Note: proposed structure, to be verified.

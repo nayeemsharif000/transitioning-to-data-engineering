@@ -1,7 +1,7 @@
 # hash-map-counting-grouping
 
-Python for Data Engineering pattern.
+Dicts as GROUP BY: counting, grouping, dedup, hash join (dict on the small side). E.g. group events by user, hash-join two lists of dicts without pandas.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 10 problems (4 easy, 4 medium, 2 hard).
 
 Status: planned.

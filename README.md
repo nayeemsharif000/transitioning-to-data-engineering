@@ -2,16 +2,27 @@
 
 Public journey transitioning into Senior Data Engineering, building SQL, Python, PySpark, dbt, Airflow, Spark and Kafka through projects during my gap year, on the path to Hyderabad in 2027.
 
-## SQL
+## Practice structure
 
-Two parts in `sql/`:
-- `interview-patterns/` — 21 patterns, Postgres, 10 problems each (4 easy, 4 medium, 2 hard) = 210 problems, from LeetCode and DataLemur.
-- `case-studies/` — business case studies with custom datasets, e.g. Ankit Bansal style problems.
+| Tool | Folder | Size |
+|---|---|---|
+| SQL | `sql/` — `interview-patterns/` (21 patterns, Postgres, 10 problems each: 4 easy, 4 medium, 2 hard = 210) + `case-studies/` (business case studies, Ankit Bansal style) | 210 problems |
+| Python | `python/` — 20 folders (10 problems each for 16 broad folders, 6 for 4 narrow folders) | 184 problems |
+| PySpark | `pyspark/` — 12 folders, 6 problems each | 72 problems |
+| Databricks / Delta Lake | `databricks/` — 12 lab folders + 1 capstone | 78 labs + capstone |
+| dbt | `dbt/` — 9 exercise folders + 1 capstone (practice only — Fundamentals already done) | 49 exercises + capstone |
+| Airflow | `airflow/` — 11 lab folders | 51 labs |
+| Kafka | `kafka/` — 11 lab folders | 53 labs |
+| Power BI (semantic layer only) | `power-bi/` — 5 folders | 13 exercises |
+| Data quality / observability | `data-quality/` — 4 folders | 13 exercises |
+| Terraform / CI-CD | `terraform-ci-cd/` — 4 folders | 11 exercises |
+| Docker / Kubernetes | `docker-kubernetes/` — 4 folders, basics only | 10 exercises |
+| NoSQL / serving stores | `nosql-serving/` — 5 folders | 12 exercises |
 
-## Python
+**Total: 756 problems/labs/exercises + 2 capstone projects (Databricks, dbt).** Counts for SQL are Mohammed's ruling (10 per folder, 4/4/2). All other counts are proposals from research (2026-12-05) — labs, not LeetCode problems — and are stated per folder in each README.
 
-19 folders, 57 problems (1 easy, 1 medium, 1 hard per folder) in `python/` — count rule to be updated after the Python review.
+No `aws/` folder (AWS is practical only inside projects, last) and no separate `git/` folder (Git is redone inside project work).
 
-## PySpark
+## Order of learning
 
-12 folders, 36 problems (1 easy, 1 medium, 1 hard per folder) in `pyspark/`. Structure proposed, to be verified.
+SQL → Python → PySpark → Databricks → dbt practice → Airflow → Kafka → Power BI → data quality → Terraform/CI-CD → Docker/Kubernetes → NoSQL/serving. Then projects, then the AI phase.

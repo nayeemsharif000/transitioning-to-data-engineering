@@ -1,9 +1,7 @@
 # 03-joins-broadcast-skew
 
-PySpark interview pattern.
+Inner/left/left-semi/left-anti, self-join, as-of/range join; broadcast join (F.broadcast) + broadcast-variable dict lookup; skewed-key diagnosis.
 
-Planned: 3 problems (1 easy, 1 medium, 1 hard) will be added here.
+Planned: 6 problems (3 easy, 2 medium, 1 hard).
 
 Status: planned.
-
-Note: proposed structure, to be verified.
