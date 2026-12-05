@@ -5,12 +5,12 @@ Public journey transitioning into Senior Data Engineering, building SQL, Python,
 ## SQL
 
 Two parts in `sql/`:
-- `interview-patterns/` — 21 patterns, Postgres, 63 problems (1 easy, 1 medium, 1 hard per pattern), from LeetCode and DataLemur.
+- `interview-patterns/` — 21 patterns, Postgres, 10 problems each (4 easy, 4 medium, 2 hard) = 210 problems, from LeetCode and DataLemur.
 - `case-studies/` — business case studies with custom datasets, e.g. Ankit Bansal style problems.
 
 ## Python
 
-19 folders, 57 problems (1 easy, 1 medium, 1 hard per folder) in `python/`.
+19 folders, 57 problems (1 easy, 1 medium, 1 hard per folder) in `python/` — count rule to be updated after the Python review.
 
 ## PySpark
 
