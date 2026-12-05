@@ -12,3 +12,8 @@ Python data manipulation: parsing, cleaning, pandas, dates, strings, files, APIs
 - snapshot-diff-reconciliation
 - sessionization-streaks-gaps-islands
 - stateful-caches-lru-hitcounter
+- database-access
+- parquet-and-file-formats
+- data-validation-and-types
+- logging-and-error-handling
+- concurrency-for-ingestion
