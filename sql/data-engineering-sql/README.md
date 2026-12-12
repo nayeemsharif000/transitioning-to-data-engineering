@@ -4,7 +4,7 @@ SQL categorised by data-engineering job, not by plain SQL pattern. Data engineer
 
 Status: mapped, not yet solved. Every variation README lists its problems with direct links to LeetCode, DataLemur or StrataScratch. No solutions are claimed for problems not yet solved.
 
-## The 10-folder map (7 created, 3 gated)
+## The complete 10-folder map
 
 | Folder | Role | Build phase | Variations | Checklist items |
 |---|---|---|---|---|
@@ -15,13 +15,13 @@ Status: mapped, not yet solved. Every variation README lists its problems with d
 | [04-analytical-aggregations-and-cohorts](04-analytical-aggregations-and-cohorts/README.md) | AE — modeling layer | B (conditional-aggregation + funnels groups) / C (medians group) | 24 | 100 |
 | [05-time-validity-and-date-spines](05-time-validity-and-date-spines/README.md) | both | B (period-over-period group) / C (intervals group) | 16 | 67 |
 | [06-strings-json-and-semi-structured](06-strings-json-and-semi-structured/README.md) | DE — pipeline | C | 8 | 25 |
-| 07-pipeline-sql-merge-incremental-late-data | DE — pipeline | D | ~6 (authored) | gated — not created |
-| 08-query-optimization-and-explain | DE — pipeline | D | ~5 (authored) | gated — not created |
-| 09-modeling-layer | AE — modeling layer | D | ~18 (authored, 4 groups) | gated — not created |
+| [07-pipeline-sql-merge-incremental-late-data](07-pipeline-sql-merge-incremental-late-data/README.md) | DE — pipeline | D | 6 planned (authored) | checklist — not solved |
+| [08-query-optimization-and-explain](08-query-optimization-and-explain/README.md) | DE — pipeline | D | 5 planned (authored) | checklist — not solved |
+| [09-modeling-layer](09-modeling-layer/README.md) | AE — modeling layer | D | 18 planned (authored, 4 groups) | checklists — not solved |
 
-Directory rule: grouped folders (01, 02, 04, 05, and 09 when created) use `folder/group/variation/`; single-family folders (03, 06) use `folder/variation/`; 00 uses README headings.
+Directory rule: grouped folders (01, 02, 04, 05 and 09) use `folder/group/variation/`; single-family folders (03, 06, 07 and 08) use `folder/variation/`; 00 uses README headings. Folders 07–09 currently hold planned checklists at folder/group level; variation folders are added as each authored exercise is built.
 
-Variation counts above are the variation folders that exist today (106, after 13 dedupe demotions to traps sections and 4 new variations: row-swap, strictly-increasing LAG, relational division, join-at-right-grain). The approved plan estimates ~150 variations including planned/authored ones in gated folders 07–09 (~29) and further variations to author inside 00–06; recount after authoring.
+Variation counts for 00–06 are the variation folders that exist today (106, after 13 dedupe demotions to traps sections and 4 new variations: row-swap, strictly-increasing LAG, relational division, join-at-right-grain). Folders 07–09 list 29 planned authored variations (6 + 5 + 18), so the full map is visible before the work is done. The approved plan estimates ~150 variations in total; recount after authoring.
 
 ## Totals (honest)
 
@@ -52,8 +52,8 @@ Merged folder numbers group DE work categories with authored-only folders (07–
 
 Done-criteria per category: recognise the shape in 30 seconds, write the skeleton cold, know the traps cold, handle the follow-up, state billion-row behaviour.
 
-## Authored gate (07, 08, 09 — not created yet)
+## Planned authored folders (07, 08, 09 — visible, not solved)
 
-No authored folder or group is created until at least 3 authored items exist for it (in 09, per group). Phases A and B must meet the done-criteria first, after which Phases C and D may interleave, with D time-boxed. The three gate items must be authored datasets with runnable solutions, not cross-links; each needs expected output, a traps note and an at-scale line. One shared raw schema is authored once and reused across 07, 08 and 09. Shortfall priority if time runs short: 07, then 08, then 09 groups B (marts) and D (tests).
+All three folders are visible from the start so the complete scope is clear. Visibility is not completion: every item is marked planned until it has an authored dataset, a runnable solution, expected output, a traps note and an at-scale line. Phases A and B should meet the done-criteria first, after which Phases C and D may interleave, with D time-boxed. One shared raw schema should be authored once and reused across 07, 08 and 09. Shortfall priority if time runs short: 07, then 08, then 09 groups B (marts) and D (tests).
 
 Planned authored contents — 07 pipeline-sql-merge-incremental-late-data (~6): MERGE upserts, partition overwrite, watermarks with lookback, out-of-order latest-wins, SCD2 via MERGE, idempotent backfill. 08 query-optimization-and-explain (~5): reading EXPLAIN, sargable predicates, predicate pushdown, skew, rewriting correlated subqueries, COUNT DISTINCT cost. 09 modeling-layer (~18): staging-and-conforming-models (6), marts-facts-and-dimensions (4), metrics-and-additivity (3), tests-as-sql (5).

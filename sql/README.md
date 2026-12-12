@@ -2,7 +2,7 @@
 
 SQL categorised by data-engineering job. Start with the shape-recognition index, then drill the folder it points to.
 
-- [`data-engineering-sql/`](data-engineering-sql/README.md) — the 10-folder DE SQL map (7 folders created; 07–09 authored and gated), ~150 planned variations, problems listed with direct LeetCode / DataLemur / StrataScratch links. Status: mapped, not yet solved.
+- [`data-engineering-sql/`](data-engineering-sql/README.md) — the complete 10-folder DE SQL map (00–06 hold linked problems; 07–09 hold planned authored checklists), ~150 planned variations, problems listed with direct LeetCode / DataLemur / StrataScratch links. Status: mapped, not yet solved.
 - [`dialect-map.md`](dialect-map.md) — the same construct across MySQL (LeetCode), Postgres (DataLemur), Redshift, Snowflake, BigQuery and Databricks.
 - [`case-studies/`](case-studies/README.md) — business case studies and the fraud scenario index. Fraud is a scenario, not a SQL shape; each scenario cross-links the variation that drills its shape.
 
@@ -27,7 +27,7 @@ Dialect for solutions: Postgres, unless a problem's platform dictates otherwise.
 | "parse the email/domain", "JSON field", "list as one string" | 06 · strings-json-and-semi-structured | Regex/string functions, JSON extraction, `STRING_AGG` |
 | "`!=` drops rows", "NOT IN returns nothing", "integer division" | 00 · foundations | Three-valued NULL logic; execution order; cast before dividing |
 
-Authored folders 07 (pipeline SQL: MERGE/incremental/late data), 08 (query optimization/EXPLAIN) and 09 (modeling layer) are gated — see the [parent README](data-engineering-sql/README.md). They are created only when at least 3 authored items exist for each.
+Authored folders 07 (pipeline SQL: MERGE/incremental/late data), 08 (query optimization/EXPLAIN) and 09 (modeling layer) are visible as planned checklists — see the [parent README](data-engineering-sql/README.md). They are part of the complete map, but nothing in them is solved yet.
 
 ## Old → new mapping
 
