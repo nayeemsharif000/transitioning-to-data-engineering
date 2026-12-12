@@ -24,3 +24,13 @@ This folder uses README headings only — no variation subfolders. Items are a t
 
 - [ ] [SS 9847 Workers by Department Since April](https://platform.stratascratch.com/coding/9847-find-the-number-of-workers-by-department) — StrataScratch — date-threshold filter plus count (must-do added 2026-12-11)
 - SS Cities With Multiple Airports — HELD: no live page found (candidate URL 404s); identity unresolved, not added. See the held list in the [parent README](../README.md).
+
+## case-and-conditional-logic (must-have, added 2026-12-11 — planned, not solved)
+
+- [ ] Searched vs simple `CASE`, nested `CASE`, `COALESCE` / `NULLIF`, and how NULL and type conversion interact inside conditional logic; classify rows without silently dropping them.
+
+## safe-casting-error-handling-collation-timezone-traps (must-have, added 2026-12-11 — planned, not solved)
+
+- [ ] Safe casting and conversion-error handling: `TRY_CAST` / `SAFE_CAST` / `TRY_TO_NUMBER` / `TRY_TO_DATE`; invalid input and overflow; failed conversion vs legitimate NULL; route rejected records instead of crashing or silently nulling them.
+- [ ] Collation traps: case/accent sensitivity and trailing spaces change equality, joins, grouping and dedup (detail also captured as an optional entry in 06).
+- [ ] Timezone traps at foundation level: never compare naive local timestamps across zones (full semantics in 05).

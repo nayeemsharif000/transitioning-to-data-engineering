@@ -6,7 +6,7 @@ Public journey transitioning into Senior Data Engineering, building SQL, Python,
 
 | Tool | Folder | Size |
 |---|---|---|
-| SQL | `sql/` — `data-engineering-sql/` (10 data-engineering categories; all 10 folders visible; 00–06 hold linked problems, 07–09 hold planned authored checklists; 106 variation folders today, ~150 planned) + `case-studies/` + `dialect-map.md` | 201 verified unique problems |
+| SQL | `sql/` — `data-engineering-sql/` (10 data-engineering categories; all 10 folders visible; 00–06 hold linked problems, 07–09 hold planned authored checklists; 106 variation folders today; 10 categories frozen 2026-12-11 after Gemini + ChatGPT completeness audits (13 must-have checklist variations added inside existing folders, 7 optional entries; planned/authored items are not solved)) + `case-studies/` + `dialect-map.md` | 201 verified unique problems |
 | Python | `python/` — 20 folders (10 problems each for 16 broad folders, 6 for 4 narrow folders) | 184 problems |
 | PySpark | `pyspark/` — 12 folders, 6 problems each | 72 problems |
 | Databricks / Delta Lake | `databricks/` — 12 lab folders + 1 capstone | 78 labs + capstone |

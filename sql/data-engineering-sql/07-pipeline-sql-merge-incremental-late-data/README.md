@@ -6,7 +6,7 @@ Status: planned. These are authored exercises, not platform problems. Nothing in
 
 This folder exists so the full SQL map is visible before the work is done. A category is complete only when each item below has a dataset, a runnable solution, expected output, a traps note and an at-scale note.
 
-## Planned variations (6)
+## Planned variations (9)
 
 - [ ] MERGE upsert — insert new rows, update changed rows, leave unchanged rows alone
 - [ ] Partition overwrite — replace one partition without touching the rest
@@ -14,6 +14,14 @@ This folder exists so the full SQL map is visible before the work is done. A cat
 - [ ] Out-of-order latest-wins — late events must not overwrite newer state
 - [ ] SCD Type 2 via MERGE — close the old validity row and open the new one
 - [ ] Idempotent backfill — running the same load twice produces the same result
+- [ ] DDL/DML and table lifecycle — CREATE/ALTER/DROP/TRUNCATE, INSERT/UPDATE/DELETE/MERGE, CTAS, temp vs permanent, views vs materialized views, constraints/keys/defaults/nullability
+- [ ] Transactions, ACID and isolation — boundaries, isolation levels, dirty/non-repeatable/phantom reads, concurrent writes and conflicts, locking/deadlocks/retries, transactional vs non-transactional operations
+- [ ] CDC merge and tombstones — log vs polling, INSERT/UPDATE/DELETE operation flags, before/after images, soft vs hard deletes and tombstones, offsets/ordering/replay, out-of-order CDC batches, snapshot + log reconciliation, staging + MERGE, delete propagation
+
+## Optional lower-priority entries (not counted in the 9, not solved)
+
+- [ ] Streaming SQL — event vs processing time, event-time windows, streaming aggregations/joins, watermarks and late events, state expiration, output modes, checkpoint/restart
+- [ ] Stored procedures, UDFs and SQL scripting — scalar/table UDFs, procedures, variables/control flow, dynamic SQL, temp functions, exception handling
 
 ## Done when
 

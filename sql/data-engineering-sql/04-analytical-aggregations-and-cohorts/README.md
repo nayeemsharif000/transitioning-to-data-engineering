@@ -11,3 +11,8 @@ Status: mapped, not yet solved. Problems to solve: 100 checklist items across 24
 | [conditional-aggregation-pivot-and-multi-grain](conditional-aggregation-pivot-and-multi-grain/README.md) | 7 | 27 |
 | [funnels-cohorts-and-retention](funnels-cohorts-and-retention/README.md) | 11 | 52 |
 | [medians-percentiles-and-outliers](medians-percentiles-and-outliers/README.md) | 6 | 21 |
+
+## Optional lower-priority entries (added 2026-12-11 — not counted in core totals, not solved)
+
+- [ ] UNPIVOT / wide-to-long, NULL handling, `UNION ALL` / UNNEST alternatives (PIVOT itself is already covered above).
+- [ ] Approximate aggregations: `APPROX_COUNT_DISTINCT`, approximate quantiles, HyperLogLog/sketches, sampling, accuracy–performance trade-off (cross-link: COUNT DISTINCT cost in 08).

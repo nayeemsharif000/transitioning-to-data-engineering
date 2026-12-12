@@ -2,7 +2,7 @@
 
 SQL categorised by data-engineering job. Start with the shape-recognition index, then drill the folder it points to.
 
-- [`data-engineering-sql/`](data-engineering-sql/README.md) — the complete 10-folder DE SQL map (00–06 hold linked problems; 07–09 hold planned authored checklists), ~150 planned variations, problems listed with direct LeetCode / DataLemur / StrataScratch links. Status: mapped, not yet solved.
+- [`data-engineering-sql/`](data-engineering-sql/README.md) — the complete, frozen 10-folder DE SQL map (00–06 hold linked problems plus explicit foundation checklists; 07–09 hold planned authored checklists; no 11th category — future topics fit inside the ten or are company-specific exceptions), problems listed with direct LeetCode / DataLemur / StrataScratch links. Status: mapped, not yet solved.
 - [`dialect-map.md`](dialect-map.md) — the same construct across MySQL (LeetCode), Postgres (DataLemur), Redshift, Snowflake, BigQuery and Databricks.
 - [`case-studies/`](case-studies/README.md) — business case studies and the fraud scenario index. Fraud is a scenario, not a SQL shape; each scenario cross-links the variation that drills its shape.
 
@@ -26,6 +26,13 @@ Dialect for solutions: Postgres, unless a problem's platform dictates otherwise.
 | "price in force at the time", "SCD Type 2", "overlapping intervals" | 05 · intervals-scd-type-2-and-as-of-joins | Range join on validity window; open-ended NULL end date |
 | "parse the email/domain", "JSON field", "list as one string" | 06 · strings-json-and-semi-structured | Regex/string functions, JSON extraction, `STRING_AGG` |
 | "`!=` drops rows", "NOT IN returns nothing", "integer division" | 00 · foundations | Three-valued NULL logic; execution order; cast before dividing |
+| "bad rows must not crash the load", "classify each row" | 00 · foundations | `CASE` conditional logic; safe casting (`TRY_CAST`/`SAFE_CAST`) with rejected-row handling |
+| "scalar vs correlated subquery", "CTE chain" | 02 · joins-grain-and-hierarchies | Subqueries and non-recursive CTEs; `EXISTS`/`NOT EXISTS`, derived tables |
+| "UTC vs local", "DST", "business-day boundary" | 05 · time-validity-and-date-spines | Time-zone/timestamp semantics; timestamptz vs timestamp |
+| "array/struct/map column", "transform each element" | 06 · strings-json-and-semi-structured | Native ARRAY/STRUCT/MAP construction, access, higher-order transforms, correlated UNNEST |
+| "CDC deletes/tombstones", "DDL/DML lifecycle", "isolation level" | 07 · pipeline-sql-merge-incremental-late-data | CDC merge + tombstones; table lifecycle; transactions/ACID/isolation (planned) |
+| "index vs scan", "bytes scanned / credits" | 08 · query-optimization-and-explain | Indexes/physical design; warehouse cost optimization (planned) |
+| "star schema", "schema drift", "governed metric" | 09 · modeling-layer | Dimensional modeling; data contracts/schema evolution; semantic layer (planned) |
 
 Authored folders 07 (pipeline SQL: MERGE/incremental/late data), 08 (query optimization/EXPLAIN) and 09 (modeling layer) are visible as planned checklists — see the [parent README](data-engineering-sql/README.md). They are part of the complete map, but nothing in them is solved yet.
 
