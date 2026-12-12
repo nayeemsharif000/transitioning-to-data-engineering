@@ -6,7 +6,7 @@ Public journey transitioning into Senior Data Engineering, building SQL, Python,
 
 | Tool | Folder | Size |
 |---|---|---|
-| SQL | `sql/` — `interview-patterns/` (21 patterns, Postgres, 10 problems each: 4 easy, 4 medium, 2 hard = 210) + `case-studies/` (business case studies, Ankit Bansal style) | 210 problems |
+| SQL | `sql/` — `data-engineering-sql/` (10 data-engineering categories; folders 00–06 created, 07–09 authored and gated; 106 variation folders today, ~150 planned) + `case-studies/` + `dialect-map.md` | 201 verified unique problems |
 | Python | `python/` — 20 folders (10 problems each for 16 broad folders, 6 for 4 narrow folders) | 184 problems |
 | PySpark | `pyspark/` — 12 folders, 6 problems each | 72 problems |
 | Databricks / Delta Lake | `databricks/` — 12 lab folders + 1 capstone | 78 labs + capstone |
@@ -19,7 +19,7 @@ Public journey transitioning into Senior Data Engineering, building SQL, Python,
 | Docker / Kubernetes | `docker-kubernetes/` — 4 folders, basics only | 10 exercises |
 | NoSQL / serving stores | `nosql-serving/` — 5 folders | 12 exercises |
 
-**Total: 756 problems/labs/exercises + 2 capstone projects (Databricks, dbt).** Counts for SQL are Mohammed's ruling (10 per folder, 4/4/2). All other counts are proposals from research (2026-12-05) — labs, not LeetCode problems — and are stated per folder in each README.
+SQL is counted separately from the other tools: 201 verified unique real problems, with 440 provisional practice slots including 66 empty placeholders. The other counts are proposals from research (2026-12-05) — labs, not LeetCode problems — and are stated per folder in each README. There are also 2 capstone projects (Databricks, dbt).
 
 No `aws/` folder (AWS is practical only inside projects, last) and no separate `git/` folder (Git is redone inside project work).
 
